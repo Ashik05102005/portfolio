@@ -1,12 +1,24 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <link rel="stylesheet" type="text/css" href="C:\Users\ASHIK\Desktop\BRIDGEON\Foundation\portfolio\pf.css">
+        <link rel="stylesheet" type="text/css" href="index.css">
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />"
         <link rel="icon" type="image/svg+xml" href="C:\Users\ASHIK\Desktop\BRIDGEON\Foundation\portfolio\code-square.svg">
         @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&display=swap');
 
         <title>ASHIKS</title>
+        <script type="text/javascript"
+                src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+        </script>
+        <script type="text/javascript">
+           (function(){
+              emailjs.init({
+                publicKey: "q17hJUXbzIPo9dTRM",
+              });
+           })();
+        </script>
+        <script src="index.js"></script>
+        
     </head>
     <body> 
         <div class="nav-container">
@@ -180,6 +192,21 @@
         <div id="contact">
             <div style="width:100%; display: flex; justify-content: center;">
             <h1 style="font-family: Helvetica, Arial, sans-serif; font-size: 450%;  ">GET IN TOUCH</h1>
+            </div>
+            <div class="form-main">
+                <form>
+                    <div id="form-container">
+                        <label>Name</label>
+                        <input type="text" id="name" placeholder="enter your name">
+                        <label>Email</label>
+                        <input type="email" id="email" placeholder="enter your emeil">
+                        <label>Subject</label>
+                        <input type="text" id="subject" placeholder="enter subject">
+                        <label>Messege</label>
+                        <textarea id="messege" placeholder="enter Messege"></textarea>
+                        <button type="submit" id="submit" onclick="sendEmail()">Send</button>
+                    </div>
+                </form>
             </div>
             <div class="contact-details">
                 <div class="icon-container">
