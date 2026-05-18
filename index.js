@@ -3,7 +3,7 @@ let obj={
     name:document.getElementById("name").value,
     email:document.getElementById('emails').value,
     subject:document.getElementById('subject').value,
-    messege:document.getElementById('messege').value
+    message:document.getElementById('messege').value
 
 }
 
